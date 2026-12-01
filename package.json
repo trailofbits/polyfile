@@ -10,8 +10,8 @@
     "check:viewer": "bash scripts/check-viewer.sh"
   },
   "devDependencies": {
-    "oxfmt": "0.78.0",
-    "oxlint": "1.93.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "typescript": "7.0.2"
   }
 }
