@@ -30,7 +30,9 @@ dependencies = [
     "cint>=1.0.0",
     "fickling>=0.0.8",
     "filelock==4.7.0",
-    "google-re2==1.1.20251105",
+    # Keep the macOS 13 and 14 wheels on Python 3.11–3.14.
+    "google-re2==1.1.20251105; python_version < '3.15'",
+    "google-re2==1.1.20261208; python_version >= '3.15'",
     "graphviz>=0.20.1",
     "intervaltree>=2.4.0",
     "jinja2>=2.1.0",

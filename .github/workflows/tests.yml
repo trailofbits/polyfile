@@ -197,7 +197,7 @@ jobs:
       ${{ matrix.python-version }}${{ matrix.python-version == '3.15' && ', advisory' || '' }})
     needs: distributions
     runs-on: ${{ matrix.os }}
-    # The locked RE2 release lacks Python 3.15 wheels (#3884).
+    # Track clean Python 3.15 installs on all three platforms (#3884).
     continue-on-error: ${{ matrix.python-version == '3.15' }}
     strategy:
       fail-fast: false
