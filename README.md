@@ -25,10 +25,14 @@ as _The ALAN Parsers Project_.
 
 ## Quickstart
 
-PolyFile requires Python 3.11 or later. The tested range is Python 3.11–3.14. On Python 3.15,
-the pinned `google-re2` dependency lacks compatible wheels, and clean installations fail while
-building it from source.
-[Track Python 3.15 installation support](https://github.com/trailofbits/polyfile/issues/3884).
+PolyFile requires Python 3.11 or later. Our main test suite targets Python 3.11–3.14.
+On Python 3.15, we check that the PolyFile wheel installs and runs on Linux, macOS, and Windows.
+
+For Python 3.15, [install PolyFile from source](#install-from-source) using the `master` branch.
+PolyFile 1.0.0 on PyPI pins a version of `google-re2` that lacks Python 3.15 wheels.
+On macOS, you need version 15 or later to use a prebuilt `google-re2` wheel with Python 3.15.
+
+### Install from PyPI
 
 You can install the latest stable version of PolyFile from PyPI with
 [uv](https://docs.astral.sh/uv/):
@@ -45,8 +49,10 @@ To run PolyFile once without installing it:
 uvx polyfile <file>
 ```
 
-To install PolyFile from source, clone the repository with its submodules and run uv in the
-same directory as this README:
+### Install from source
+
+Clone the repository and activate a virtual environment with your chosen Python version.
+Run these commands from the repository root to fetch the submodules and install PolyFile.
 ```
 git submodule update --init --recursive
 uv pip install .
